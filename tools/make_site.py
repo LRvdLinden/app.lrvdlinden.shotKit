@@ -19,17 +19,17 @@ def head(title, desc, path):
 <meta property="og:url" content="{url}">
 <meta property="og:image" content="https://shotkit.lrvdlinden.app/assets/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
+<script src="assets/lang.js"></script>
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
 <header class="top"><div class="wrap top-in">
   <a class="brand" href="index.html"><img src="assets/icon-64.png" alt="" width="36" height="36">ShotKit</a>
-  <nav class="nav" aria-label="Hoofdmenu">
+  <nav class="nav" aria-label="Hoofdmenu" data-en-label="Main menu">
     <a href="index.html#functies" data-i18n="nav.features">Functies</a>
     <a href="index.html#sneltoetsen" data-i18n="nav.shortcuts">Sneltoetsen</a>
     <a href="privacy.html" data-i18n="nav.privacy">Privacy</a>
     <a href="support.html" data-i18n="nav.support">Support</a>
-    <button class="lang" id="lang" type="button">English</button>
   </nav>
 </div></header>
 <div class="wrap">

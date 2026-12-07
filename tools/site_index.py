@@ -57,7 +57,7 @@ HERO = """<main>
     <p class="note rise" style="--d:4" data-i18n="hero.note">Gratis · macOS 14 Sonoma of nieuwer · Geen account, geen tracking</p>
   </div>
   <div class="stage-wrap">
-    <div class="stage" role="img" aria-label="Animatie: een gebied wordt geselecteerd, vastgelegd en gemarkeerd met een pijl, een kader en genummerde stappen">
+    <div class="stage" role="img" aria-label="Animatie: een gebied wordt geselecteerd, vastgelegd en gemarkeerd met een pijl, een kader en genummerde stappen" data-en-label="Animation: an area is selected, captured and marked up with an arrow, a box and numbered steps">
       <div class="menubar"><span></span><span></span><b></b></div>
       <div class="win">
         <div class="win-bar"><i style="background:#FF5F57"></i><i style="background:#FEBC2E"></i><i style="background:#28C840"></i></div>

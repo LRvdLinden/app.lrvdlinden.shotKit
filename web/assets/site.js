@@ -1,4 +1,4 @@
-// ShotKit website: animations on scroll, Dutch/English switch, current year.
+// ShotKit website: animations on scroll, Dutch or English by location, current year.
 (function () {
   var d = document;
   d.documentElement.classList.add("js");
@@ -83,24 +83,15 @@
       if (!(key in nl)) nl[key] = el.textContent;
       el.textContent = lang === "en" && en[key] ? en[key] : nl[key];
     }
-    var btn = document.getElementById("lang");
-    if (btn) {
-      btn.textContent = lang === "en" ? "Nederlands" : "English";
-      btn.setAttribute("aria-label", lang === "en" ? "Toon de site in het Nederlands" : "Show the site in English");
+    if (lang === "en") {
+      var labels = document.querySelectorAll("[data-en-label]");
+      for (var k = 0; k < labels.length; k++) labels[k].setAttribute("aria-label", labels[k].getAttribute("data-en-label"));
     }
   }
 
-  var saved = null;
-  try { saved = window.localStorage.getItem("shotkit.lang"); } catch (e) {}
-  var lang = saved || ((navigator.language || "nl").toLowerCase().indexOf("nl") === 0 ? "nl" : "en");
-  apply(lang);
-
-  var btn = document.getElementById("lang");
-  if (btn) btn.addEventListener("click", function () {
-    lang = lang === "en" ? "nl" : "en";
-    try { window.localStorage.setItem("shotkit.lang", lang); } catch (e) {}
-    apply(lang);
-  });
+  // Dutch for visitors in the Netherlands or Belgium, English for everyone else (set in <head>).
+  apply(window.__shotkitLang || "en");
+  document.documentElement.classList.remove("i18n-pending");
 
   var years = document.querySelectorAll(".year");
   for (var j = 0; j < years.length; j++) years[j].textContent = String(new Date().getFullYear());
