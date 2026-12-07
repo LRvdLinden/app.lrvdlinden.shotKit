@@ -1,0 +1,28 @@
+WHAT THE APP DOES
+ShotKit is a menu bar screenshot utility for macOS. It captures an area, a window or the full screen, lets the user mark up the image (arrows, boxes, text, numbered steps, highlight, blur, crop) and copy, save, share or print it. It also offers scrolling capture, on-device text recognition (copy text from the screen), pinning screenshots above other windows and recording an area as MP4 or GIF. The app has no Dock icon; it lives in the menu bar.
+
+HOW TO TEST
+1. Launch ShotKit. A welcome window opens (3 pages). On page 2 click "Allow access" and enable ShotKit under System Settings > Privacy & Security > Screen & System Audio Recording. macOS may ask to quit and reopen the app; reopen it from Applications.
+2. Click the ShotKit icon (corner brackets with a dot) in the menu bar. All actions are in this menu.
+3. Capture area (Option-Shift-4): the screen freezes; drag a rectangle, or click a window. Esc cancels, Space switches to window mode. The editor opens.
+4. In the editor, use the tools at the top (Arrow, Rectangle, Text, Counter, Highlight, Blur, Crop), then Copy, Save, Save as, Share, Print, Pin, Copy text or Open in Preview at the bottom. Saved files go to Pictures/ShotKit.
+5. Scrolling capture (Option-Shift-S): select an area of a scrollable window (for example a long web page in Safari), scroll down slowly, then click Done in the floating panel. The stitched image opens in the editor.
+6. Copy text from screen (Option-Shift-T): select an area with text; the recognised text is copied to the clipboard.
+7. Pin an area to the screen: select an area; it floats above other windows. Drag to move, scroll to resize, right-click for options, Esc to close.
+8. Record screen / Record GIF: select an area, then click Stop in the floating control (or choose Stop recording in the menu). The file is saved in Movies/ShotKit and shown in Finder.
+9. Settings (menu > Settings...): after-capture actions, file format, folder, appearance, shortcuts, links and the "More apps from the developer" card.
+
+PERMISSIONS
+Screen Recording only, requested on first launch and when a capture starts without it. Without it the app cannot capture and shows the welcome window again. Files are written to Pictures/ShotKit and Movies/ShotKit (assets entitlements) or to a folder the user chooses (user-selected files, security-scoped bookmark). Printing uses the print entitlement.
+
+DATA
+No network access at all: no account, analytics, ads or tracking. Text recognition uses Apple's Vision framework on device. The last 10 captures are kept in the app container for the Recent menu and can be cleared in Settings > About.
+
+ACCOUNT
+No login required.
+
+IN-APP PURCHASES
+The app contains no in-app purchases, subscriptions or ads. Settings has a link to the developer's donation page on the web (optional).
+
+OTHER
+Global shortcuts use Option-Shift plus one key and can be turned off in Settings > Shortcuts. The app may ask for an App Store rating with the system prompt (requestReview), at the earliest 4 hours after first use and at most once a week. The "More apps from the developer" card opens lrvdlinden.app in the browser.

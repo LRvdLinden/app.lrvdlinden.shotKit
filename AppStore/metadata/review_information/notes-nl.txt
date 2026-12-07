@@ -1,0 +1,30 @@
+(Nederlandse referentiekopie, niet uploaden)
+
+WAT DE APP DOET
+ShotKit is een screenshot-hulpprogramma in de menubalk van macOS. Het legt een gebied, een venster of het hele scherm vast; de gebruiker markeert de afbeelding (pijlen, kaders, tekst, genummerde stappen, markeren, vervagen, bijsnijden) en kopieert, bewaart, deelt of print hem. Verder: scrollend vastleggen, tekstherkenning op het apparaat (tekst van het scherm kopiëren), screenshots vastpinnen boven andere vensters en een gebied opnemen als MP4 of GIF. De app heeft geen Dock-icoon; hij staat in de menubalk.
+
+ZO TEST JE
+1. Start ShotKit. Een welkomstvenster opent (3 pagina's). Klik op pagina 2 op "Toegang geven" en zet ShotKit aan bij Systeeminstellingen > Privacy en beveiliging > Scherm- en systeemaudio-opname. macOS vraagt mogelijk de app te stoppen en opnieuw te openen.
+2. Klik op het ShotKit-icoon (kaderhoeken met stip) in de menubalk. Alle acties staan in dit menu.
+3. Gebied vastleggen (⌥⇧4): het scherm bevriest; sleep een rechthoek of klik op een venster. Esc annuleert, Spatie wisselt naar venstermodus. De editor opent.
+4. Gebruik in de editor de tools bovenaan (Pijl, Rechthoek, Tekst, Teller, Markeren, Vervagen, Bijsnijden) en onderaan Kopiëren, Bewaren, Bewaar als, Delen, Afdrukken, Vastpinnen, Tekst kopiëren of Open in Voorvertoning. Bewaarde bestanden komen in Afbeeldingen/ShotKit.
+5. Scrollend vastleggen (⌥⇧S): kies een gebied van een scrollbaar venster, scroll rustig omlaag en klik op Klaar in het zwevende paneel. De samengevoegde afbeelding opent in de editor.
+6. Tekst van scherm kopiëren (⌥⇧T): kies een gebied met tekst; de tekst staat op het klembord.
+7. Gebied op scherm vastpinnen: kies een gebied; het zweeft boven andere vensters. Slepen om te verplaatsen, scrollen om te vergroten, rechtsklik voor opties, Esc om te sluiten.
+8. Scherm opnemen / GIF opnemen: kies een gebied en klik op Stop in de zwevende bediening (of Opname stoppen in het menu). Het bestand komt in Films/ShotKit en wordt in de Finder getoond.
+9. Instellingen: acties na vastleggen, bestandsformaat, map, weergave, sneltoetsen, links en de kaart "Meer apps van de ontwikkelaar".
+
+RECHTEN
+Alleen schermopname, gevraagd bij de eerste start en als een opname zonder toestemming start. Bestanden in Afbeeldingen/ShotKit en Films/ShotKit of een zelfgekozen map. Printen via de print-entitlement.
+
+GEGEVENS
+Geen netwerktoegang: geen account, analytics, advertenties of tracking. Tekstherkenning met Apple Vision op het apparaat. De laatste 10 opnamen staan in de app-container voor het menu Recent en zijn te wissen via Instellingen > Over.
+
+ACCOUNT
+Geen login nodig.
+
+IN-APP AANKOPEN
+Geen in-app aankopen, abonnementen of advertenties. In Instellingen staat een link naar de donatiepagina op het web (vrijwillig).
+
+OVERIG
+Algemene sneltoetsen zijn ⌥⇧ plus één toets en kunnen uit in Instellingen > Sneltoetsen. De app kan om een beoordeling vragen via de systeemprompt (requestReview), op z'n vroegst 4 uur na eerste gebruik en hoogstens eens per week. De kaart "Meer apps van de ontwikkelaar" opent lrvdlinden.app in de browser.

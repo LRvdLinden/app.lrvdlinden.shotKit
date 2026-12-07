@@ -1,0 +1,22 @@
+ShotKit Privacy Policy (macOS)
+Last updated: 7 December 2026
+
+ShotKit is a screenshot app for macOS by LRvdLinden. In short: nothing leaves your Mac.
+
+What ShotKit collects
+Nothing. ShotKit has no account, no analytics, no advertising and no tracking, and it does not connect to the internet.
+
+Screen recording permission
+macOS asks you for screen recording permission. ShotKit only uses it when you start a screenshot or a recording yourself. The images and videos are processed on your Mac only.
+
+Where your files are
+Screenshots are saved in Pictures/ShotKit (or a folder you choose), recordings in Movies/ShotKit. ShotKit keeps your last 10 captures inside its own app folder so you can reopen them; you can clear them in Settings › About.
+
+Text recognition
+Copying text from the screen uses Apple's Vision framework, which runs entirely on your Mac.
+
+App Store
+If you download ShotKit from the Mac App Store, Apple may collect data under its own privacy policy. The developer only receives the anonymous statistics Apple shares with all developers.
+
+Questions
+https://shotkit.lrvdlinden.app/support.html

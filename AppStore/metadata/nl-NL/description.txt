@@ -1,0 +1,33 @@
+ShotKit is de screenshot-app voor je menubalk. Druk op ⌥⇧4, kies een gebied of venster, markeer wat belangrijk is en deel het meteen. Ideaal voor bugrapporten, handleidingen, klantvragen en tickets.
+
+VASTLEGGEN
+• Gebied, venster of volledig scherm
+• Het scherm bevriest terwijl je kiest, met vergrootglas en maatlabel
+• Laatste gebied opnieuw vastleggen met één toets
+• Vastleggen met vertraging, handig voor menu’s en tooltips
+• Scrollend vastleggen: lange pagina’s en chats in één afbeelding
+
+MARKEREN
+• Pijlen, lijnen, rechthoeken en ellipsen
+• Tekst en genummerde stappen
+• Markeerstift en vervagen voor privégegevens
+• Bijsnijden, ongedaan maken en opnieuw
+
+DELEN EN BEWAREN
+• Kopiëren, bewaren, bewaren als PNG of JPG, delen en afdrukken
+• Openen in Voorvertoning
+• Kies zelf wat er na het vastleggen gebeurt: editor openen, naar klembord, direct bewaren
+
+MEER
+• Tekst van het scherm kopiëren (tekstherkenning op je Mac)
+• Screenshots vastpinnen boven andere vensters
+• Het scherm opnemen als video (MP4) of GIF
+• Recente opnamen, openen vanaf klembord of bestand
+• Sneltoetsen die in elke app werken
+• Licht, donker of automatisch
+• In 10 talen
+
+PRIVACY
+ShotKit maakt geen netwerkverbindingen, heeft geen account en verzamelt geen gegevens. Je screenshots blijven op je Mac tot je ze zelf deelt.
+
+Gemaakt door LRvdLinden. Meer apps voor iPhone, iPad, Apple TV en Homey vind je op lrvdlinden.app.

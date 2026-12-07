@@ -1,0 +1,1 @@
+First release of ShotKit: capture an area, a window or the screen, scrolling capture, an editor with arrows, boxes, text, steps, highlight and blur, copy text from the screen, pin screenshots and record video or GIF.

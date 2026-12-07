@@ -1,0 +1,1 @@
+Eerste versie van ShotKit: vastleggen van gebied, venster of scherm, scrollend vastleggen, editor met pijlen, kaders, tekst, stappen, markeren en vervagen, tekst kopiëren van het scherm, vastpinnen en opnemen als video of GIF.

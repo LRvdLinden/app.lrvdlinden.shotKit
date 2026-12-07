@@ -1,0 +1,33 @@
+ShotKit is the screenshot app for your menu bar. Press ⌥⇧4, pick an area or a window, mark what matters and share it straight away. Perfect for bug reports, guides, customer questions and tickets.
+
+CAPTURE
+• Area, window or full screen
+• The screen freezes while you choose, with a magnifier and a size label
+• Capture the last area again with one key
+• Capture with a delay, handy for menus and tooltips
+• Scrolling capture: long pages and chats in one image
+
+MARK UP
+• Arrows, lines, rectangles and ellipses
+• Text and numbered steps
+• Highlighter, and blur for private details
+• Crop, undo and redo
+
+SHARE AND SAVE
+• Copy, save, save as PNG or JPG, share and print
+• Open in Preview
+• Choose what happens after a capture: open the editor, copy to the clipboard, save straight away
+
+MORE
+• Copy text from the screen (text recognition on your Mac)
+• Pin screenshots on top of other windows
+• Record the screen as video (MP4) or GIF
+• Recent captures, open from the clipboard or a file
+• Shortcuts that work in every app
+• Light, dark or automatic
+• Available in 10 languages
+
+PRIVACY
+ShotKit makes no network connections, has no account and collects no data. Your screenshots stay on your Mac until you share them yourself.
+
+Made by LRvdLinden. Find more apps for iPhone, iPad, Apple TV and Homey at lrvdlinden.app.

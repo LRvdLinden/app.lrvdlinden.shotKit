@@ -1,0 +1,22 @@
+Privacyverklaring ShotKit (macOS)
+Laatst bijgewerkt: 7 december 2026
+
+ShotKit is een screenshot-app voor macOS van LRvdLinden. Kort gezegd: niets verlaat je Mac.
+
+Wat ShotKit verzamelt
+Niets. ShotKit heeft geen account, geen analytics, geen advertenties en geen tracking, en maakt geen verbinding met internet.
+
+Toestemming voor schermopname
+macOS vraagt je om toestemming voor schermopname. ShotKit gebruikt die alleen als je zelf een screenshot of opname start. De beelden en video's worden alleen op je Mac verwerkt.
+
+Waar je bestanden staan
+Screenshots worden bewaard in Afbeeldingen/ShotKit (of een map die je zelf kiest), opnamen in Films/ShotKit. ShotKit bewaart je laatste 10 opnamen in zijn eigen app-map zodat je ze opnieuw kunt openen; je wist ze via Instellingen › Over.
+
+Tekstherkenning
+Tekst van het scherm kopiëren gebruikt het Vision-framework van Apple, dat volledig op je Mac draait.
+
+App Store
+Download je ShotKit uit de Mac App Store, dan kan Apple gegevens verzamelen volgens zijn eigen privacybeleid. De ontwikkelaar krijgt alleen de anonieme statistieken die Apple met alle ontwikkelaars deelt.
+
+Vragen
+https://shotkit.lrvdlinden.app/support.html
