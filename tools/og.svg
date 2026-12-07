@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#F6F7FA"/>
+  <g transform="translate(96 175) scale(0.27)">
+    <rect x="100" y="100" width="824" height="824" rx="185" fill="#121726"/>
+    <g fill="none" stroke="#FFF" stroke-width="56" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M298 446 V298 H446"/><path d="M578 298 H726 V446"/><path d="M726 578 V726 H578"/><path d="M446 726 H298 V578"/>
+    </g>
+    <circle cx="512" cy="512" r="78" fill="#4C6BFF"/>
+  </g>
+  <text x="420" y="290" font-family="Helvetica, Arial, sans-serif" font-size="96" font-weight="700" fill="#121726">ShotKit</text>
+  <text x="420" y="360" font-family="Helvetica, Arial, sans-serif" font-size="38" fill="#4A5068">Screenshots maken, markeren en delen</text>
+  <text x="420" y="410" font-family="Helvetica, Arial, sans-serif" font-size="38" fill="#4A5068">op je Mac.</text>
+  <text x="420" y="500" font-family="Helvetica, Arial, sans-serif" font-size="28" font-weight="600" fill="#2747E8">shotkit.lrvdlinden.app</text>
+</svg>

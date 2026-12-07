@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://shotkit.lrvdlinden.app/sitemap.xml

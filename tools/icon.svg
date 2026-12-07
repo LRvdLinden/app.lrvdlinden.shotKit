@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <filter id="s" x="-10%" y="-10%" width="120%" height="125%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="14"/>
+      <feOffset dy="12" result="b"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.30"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <g filter="url(#s)">
+    <rect x="100" y="100" width="824" height="824" rx="185" fill="#121726"/>
+  </g>
+  <g fill="none" stroke="#FFFFFF" stroke-width="56" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M298 446 V298 H446"/><path d="M578 298 H726 V446"/><path d="M726 578 V726 H578"/><path d="M446 726 H298 V578"/>
+  </g>
+  <circle cx="512" cy="512" r="78" fill="#4C6BFF"/>
+</svg>
