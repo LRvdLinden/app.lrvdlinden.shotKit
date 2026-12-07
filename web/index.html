@@ -18,8 +18,7 @@
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-<div class="wrap">
-<header class="top">
+<header class="top"><div class="wrap top-in">
   <a class="brand" href="index.html"><img src="assets/icon-64.png" alt="" width="36" height="36">ShotKit</a>
   <nav class="nav" aria-label="Hoofdmenu">
     <a href="index.html#functies" data-i18n="nav.features">Functies</a>
@@ -28,78 +27,130 @@
     <a href="support.html" data-i18n="nav.support">Support</a>
     <button class="lang" id="lang" type="button">English</button>
   </nav>
-</header>
+</div></header>
+<div class="wrap">
 <main>
 <section class="hero" aria-labelledby="hero-title">
   <div class="hero-text">
-    <p class="eyebrow" data-i18n="hero.eyebrow">Screenshot-app voor macOS</p>
-    <h1 id="hero-title" data-i18n="hero.title">Vastleggen, markeren en delen. In seconden.</h1>
-    <p class="lead" data-i18n="hero.lead">ShotKit woont in je menubalk. Kies een gebied, een venster of het hele scherm, teken pijlen en kaders, vervaag wat privé is en deel het meteen.</p>
-    <div class="cta">
+    <p class="eyebrow rise" style="--d:0"><i></i><span data-i18n="hero.eyebrow">Screenshot-app voor macOS</span></p>
+    <h1 id="hero-title" class="rise" style="--d:1"><span data-i18n="hero.title1">Vastleggen, markeren en delen.</span> <span class="grad" data-i18n="hero.title2">In seconden.</span></h1>
+    <p class="lead rise" style="--d:2" data-i18n="hero.lead">ShotKit woont in je menubalk. Kies een gebied, een venster of het hele scherm, teken pijlen en kaders, vervaag wat privé is en deel het meteen.</p>
+    <div class="cta rise" style="--d:3">
       <a class="btn btn-primary" href="#functies" aria-disabled="true" data-i18n="hero.cta">Binnenkort in de Mac App Store</a>
-      <a class="btn btn-ghost" href="#functies" data-i18n="hero.more">Bekijk wat het kan</a>
+      <a class="btn btn-ghost" href="#hoe" data-i18n="hero.more">Bekijk wat het kan</a>
     </div>
-    <p class="note" data-i18n="hero.note">Gratis · macOS 14 Sonoma of nieuwer · Geen account, geen tracking</p>
+    <p class="note rise" style="--d:4" data-i18n="hero.note">Gratis · macOS 14 Sonoma of nieuwer · Geen account, geen tracking</p>
   </div>
-  <div class="mock" role="img" aria-label="Voorbeeld van de ShotKit-editor met een pijl, een kader, genummerde stappen en een vervaagd stuk">
-    <div class="mock-bar"><span style="background:#FF5F57"></span><span style="background:#FEBC2E"></span><span style="background:#28C840"></span><span class="t">ShotKit — 2026-12-07 16.24.05</span></div>
-    <div class="mock-tools"><i>Selecteer</i><i>Rechthoek</i><i>Ellips</i><i class="on">Pijl</i><i>Tekst</i><i>Markeer</i><i>Vervaag</i><i>Teller</i><i>Bijsnijden</i></div>
-    <div class="mock-canvas">
-      <div class="shot">
-        <div class="nav-strip"></div>
-        <div class="l" style="top:24%;width:40%;height:6%;background:#C9CEDB"></div>
-        <div class="l" style="top:36%;width:48%"></div>
-        <div class="l" style="top:44%;width:42%"></div>
-        <div class="l" style="top:52%;width:30%"></div>
-        <div class="btn-fake"></div>
-        <div class="blur"></div>
-        <div class="box"></div>
-        <span class="count" style="left:2%;top:54%">1</span>
-        <span class="count" style="right:4%;top:20%">2</span>
-        <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><g fill="none" stroke="#FF7A2F" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"><path d="M95 95 L8 12"/><path d="M8 40 L8 12 L34 12"/></g></svg>
+  <div class="stage-wrap">
+    <div class="stage" role="img" aria-label="Animatie: een gebied wordt geselecteerd, vastgelegd en gemarkeerd met een pijl, een kader en genummerde stappen">
+      <div class="menubar"><span></span><span></span><b></b></div>
+      <div class="win">
+        <div class="win-bar"><i style="background:#FF5F57"></i><i style="background:#FEBC2E"></i><i style="background:#28C840"></i></div>
+        <div class="l hd"></div>
+        <div class="l" style="top:30%;width:50%"></div>
+        <div class="l" style="top:39%;width:44%"></div>
+        <div class="l" style="top:48%;width:34%"></div>
+        <div class="pb"></div>
+        <div class="img"></div>
+        <div class="mail"></div>
+        <div class="mark-box"></div>
+        <svg class="mark-arrow" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path pathLength="100" vector-effect="non-scaling-stroke" d="M96 92 L4 10 M4 10 L4 40 M4 10 L34 10"/></svg>
+        <span class="badge b1">1</span>
+        <span class="badge b2">2</span>
       </div>
+      <div class="dim"></div>
+      <div class="sel"><span class="sel-size">640 × 380</span></div>
+      <div class="flash"></div>
+      <svg class="cursor" viewBox="0 0 26 26" aria-hidden="true"><g stroke="#121726" stroke-width="2.2" stroke-linecap="round"><path d="M13 2v8M13 16v8M2 13h8M16 13h8"/></g><g stroke="#fff" stroke-width="1.2" stroke-linecap="round"><path d="M13 3v6M13 17v6M3 13h6M17 13h6"/></g></svg>
+      <div class="toast"><i></i><span data-i18n="toast">Gekopieerd naar klembord</span></div>
     </div>
+    <div class="chip c1"><kbd>⌥⇧4</kbd></div>
+    <div class="chip c2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8V4h4M16 4h4v4M20 16v4h-4M8 20H4v-4M8 9h8M12 9v7"/></svg><span data-i18n="chip.copied">Tekst gekopieerd</span></div>
+    <div class="chip c3"><i class="rec"></i><span data-i18n="chip.rec">GIF opnemen</span></div>
+  </div>
+</section>
+<div class="marquee" aria-hidden="true"><div class="marquee-track">
+  <span data-i18n="m1">Bugrapporten</span>
+  <span data-i18n="m2">Handleidingen</span>
+  <span data-i18n="m3">Klantvragen</span>
+  <span data-i18n="m4">Presentaties</span>
+  <span data-i18n="m5">Tickets</span>
+  <span data-i18n="m6">Lange chats</span>
+  <span data-i18n="m7">Wachtwoorden vervagen</span>
+  <span data-i18n="m8">Stappenplannen</span>
+  <span data-i18n="m9">Ontwerpfeedback</span>
+  <span data-i18n="m10">Bonnetjes en bestellingen</span>
+  <span data-i18n="m1">Bugrapporten</span>
+  <span data-i18n="m2">Handleidingen</span>
+  <span data-i18n="m3">Klantvragen</span>
+  <span data-i18n="m4">Presentaties</span>
+  <span data-i18n="m5">Tickets</span>
+  <span data-i18n="m6">Lange chats</span>
+  <span data-i18n="m7">Wachtwoorden vervagen</span>
+  <span data-i18n="m8">Stappenplannen</span>
+  <span data-i18n="m9">Ontwerpfeedback</span>
+  <span data-i18n="m10">Bonnetjes en bestellingen</span>
+</div></div>
+
+<section id="hoe" aria-labelledby="s-title">
+  <p class="kicker reveal" data-i18n="s.kicker">Zo werkt het</p>
+  <h2 id="s-title" class="reveal" data-i18n="s.title">Drie stappen. Klaar.</h2>
+  <p class="section-lead reveal" data-i18n="s.lead">Geen vensters om door te klikken: ShotKit blijft uit beeld tot je het nodig hebt.</p>
+  <div class="steps">
+    <div class="step reveal" style="--r:0"><div class="step-n" style="--i:0">1</div><h3 data-i18n="s1.t">Druk op ⌥⇧4</h3><p data-i18n="s1.d">Het scherm bevriest, dus menu’s en tooltips blijven staan.</p></div>
+    <div class="step reveal" style="--r:1"><div class="step-n" style="--i:1">2</div><h3 data-i18n="s2.t">Kies een gebied</h3><p data-i18n="s2.d">Sleep, of klik op een venster. Het vergrootglas helpt bij pixelprecieze randen.</p></div>
+    <div class="step reveal" style="--r:2"><div class="step-n" style="--i:2">3</div><h3 data-i18n="s3.t">Markeer en deel</h3><p data-i18n="s3.d">Pijl, kader, vervagen. Daarna kopiëren, bewaren of delen in één klik.</p></div>
   </div>
 </section>
 
 <section id="functies" aria-labelledby="f-title">
-  <h2 id="f-title" data-i18n="f.title">Alles voor een duidelijke screenshot</h2>
-  <p class="section-lead" data-i18n="f.lead">Geïnspireerd door de vertrouwde werkwijze van Greenshot, opnieuw gebouwd voor de Mac.</p>
+  <p class="kicker reveal" data-i18n="f.kicker">Functies</p>
+  <h2 id="f-title" class="reveal" data-i18n="f.title">Alles voor een duidelijke screenshot</h2>
+  <p class="section-lead reveal" data-i18n="f.lead">Geïnspireerd door de vertrouwde werkwijze van Greenshot, opnieuw gebouwd voor de Mac.</p>
   <div class="grid">
-    <article class="card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/><circle cx="12" cy="12" r="2" fill="currentColor"/></svg><h3 data-i18n="f1.t">Gebied, venster of volledig scherm</h3><p data-i18n="f1.d">Het scherm bevriest terwijl je kiest, met een vergrootglas voor pixelprecieze randen.</p></article>
-    <article class="card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M12 8v8M9 13l3 3 3-3"/></svg><h3 data-i18n="f2.t">Scrollend vastleggen</h3><p data-i18n="f2.d">Lange webpagina’s en chats in één afbeelding: scroll gewoon en ShotKit plakt het aan elkaar.</p></article>
-    <article class="card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19L19 5M12 5h7v7"/></svg><h3 data-i18n="f3.t">Editor met alle tools</h3><p data-i18n="f3.d">Pijlen, rechthoeken, ellipsen, tekst, genummerde stappen, markeerstift, vervagen en bijsnijden.</p></article>
-    <article class="card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8V4h4M16 4h4v4M20 16v4h-4M8 20H4v-4M8 9h8M12 9v7"/></svg><h3 data-i18n="f4.t">Tekst van het scherm kopiëren</h3><p data-i18n="f4.d">Kies een gebied en de tekst staat op je klembord. Herkenning gebeurt op je Mac.</p></article>
-    <article class="card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4h6l-1 6 3 3H7l3-3-1-6zM12 13v7"/></svg><h3 data-i18n="f5.t">Vastpinnen op het scherm</h3><p data-i18n="f5.d">Laat een screenshot boven andere vensters zweven als naslag tijdens je werk.</p></article>
-    <article class="card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3" fill="currentColor"/></svg><h3 data-i18n="f6.t">Video of GIF opnemen</h3><p data-i18n="f6.d">Neem een deel van het scherm op als MP4, of als GIF voor chats en tickets.</p></article>
+    <article class="card reveal" style="--r:0"><div class="demo d-area" aria-hidden="true"><div class="pg"></div><div class="ln" style="left:18%;top:30%;width:40%"></div><div class="ln" style="left:18%;top:44%;width:52%"></div><div class="ln" style="left:18%;top:58%;width:30%"></div><div class="s"></div><div class="lens"></div></div><h3 data-i18n="f1.t">Gebied, venster of volledig scherm</h3><p data-i18n="f1.d">Het scherm bevriest terwijl je kiest, met een vergrootglas voor pixelprecieze randen.</p></article>
+    <article class="card reveal" style="--r:1"><div class="demo d-scroll" aria-hidden="true"><div class="pg"><div class="feed"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div><span class="plus">→</span><div class="long"></div></div><h3 data-i18n="f2.t">Scrollend vastleggen</h3><p data-i18n="f2.d">Lange webpagina’s en chats in één afbeelding: scroll gewoon en ShotKit plakt het aan elkaar.</p></article>
+    <article class="card reveal" style="--r:2"><div class="demo d-edit" aria-hidden="true"><div class="pg"></div><div class="ln" style="left:20%;top:34%;width:44%"></div><div class="ln" style="left:20%;top:50%;width:30%"></div><div class="hl"></div><svg viewBox="0 0 300 170" preserveAspectRatio="none"><rect class="bx" pathLength="100" x="52" y="44" width="120" height="44" rx="8"/><path class="arr" pathLength="100" d="M250 140 L180 82 M180 82 L183 104 M180 82 L202 84"/></svg><span class="bd" style="left:14%;top:20%">1</span><span class="bd n2" style="left:62%;top:58%">2</span></div><h3 data-i18n="f3.t">Editor met alle tools</h3><p data-i18n="f3.d">Pijlen, rechthoeken, ellipsen, tekst, genummerde stappen, markeerstift, vervagen en bijsnijden.</p></article>
+    <article class="card reveal" style="--r:0"><div class="demo d-ocr" aria-hidden="true"><div class="pg"></div><div class="ln" style="left:18%;top:28%;width:60%"></div><div class="ln" style="left:18%;top:40%;width:48%"></div><div class="ln" style="left:18%;top:52%;width:56%"></div><div class="ln" style="left:18%;top:64%;width:36%"></div><div class="scan"></div><span class="copied">⌘V ✓</span></div><h3 data-i18n="f4.t">Tekst van het scherm kopiëren</h3><p data-i18n="f4.d">Kies een gebied en de tekst staat op je klembord. Herkenning gebeurt op je Mac.</p></article>
+    <article class="card reveal" style="--r:1"><div class="demo d-pin" aria-hidden="true"><div class="back"></div><div class="ln" style="left:16%;top:30%;width:34%"></div><div class="ln" style="left:16%;top:44%;width:42%"></div><div class="ln" style="left:16%;top:58%;width:26%"></div><div class="pinned"></div></div><h3 data-i18n="f5.t">Vastpinnen op het scherm</h3><p data-i18n="f5.d">Laat een screenshot boven andere vensters zweven als naslag tijdens je werk.</p></article>
+    <article class="card reveal" style="--r:2"><div class="demo d-rec" aria-hidden="true"><div class="frame"></div><div class="bar"><i></i><span>REC</span><b></b><span>GIF</span></div></div><h3 data-i18n="f6.t">Video of GIF opnemen</h3><p data-i18n="f6.d">Neem een deel van het scherm op als MP4, of als GIF voor chats en tickets.</p></article>
   </div>
 </section>
 
 <section id="sneltoetsen" aria-labelledby="k-title">
-  <h2 id="k-title" data-i18n="k.title">Sneltoetsen die overal werken</h2>
-  <p class="section-lead" data-i18n="k.lead">Elke sneltoets is ⌥⇧ plus één toets, dus je hoeft nooit naar de menubalk.</p>
-  <div class="keys-box"><table class="keys"><tbody>
-    <tr><td><kbd>⌥⇧4</kbd></td><td data-i18n="k1">Gebied vastleggen</td></tr>
-    <tr><td><kbd>⌥⇧R</kbd></td><td data-i18n="k2">Laatste gebied opnieuw</td></tr>
-    <tr><td><kbd>⌥⇧W</kbd></td><td data-i18n="k3">Venster vastleggen</td></tr>
-    <tr><td><kbd>⌥⇧3</kbd></td><td data-i18n="k4">Volledig scherm vastleggen</td></tr>
-    <tr><td><kbd>⌥⇧S</kbd></td><td data-i18n="k5">Scrollend vastleggen</td></tr>
-    <tr><td><kbd>⌥⇧D</kbd></td><td data-i18n="k6">Vastleggen met vertraging</td></tr>
-    <tr><td><kbd>⌥⇧V</kbd></td><td data-i18n="k7">Openen vanaf klembord</td></tr>
-    <tr><td><kbd>⌥⇧T</kbd></td><td data-i18n="k8">Tekst van scherm kopiëren</td></tr>
-    <tr><td><kbd>⌥⇧5</kbd></td><td data-i18n="k9">Scherm opnemen</td></tr>
-  </tbody></table></div>
+  <p class="kicker reveal" data-i18n="k.kicker">Toetsenbord</p>
+  <h2 id="k-title" class="reveal" data-i18n="k.title">Sneltoetsen die overal werken</h2>
+  <p class="section-lead reveal" data-i18n="k.lead">Elke sneltoets is ⌥⇧ plus één toets, dus je hoeft nooit naar de menubalk.</p>
+  <div class="keys-grid">
+    <div class="key-row reveal" style="--r:0"><kbd style="--i:0">⌥⇧4</kbd><span data-i18n="k1">Gebied vastleggen</span></div>
+    <div class="key-row reveal" style="--r:1"><kbd style="--i:1">⌥⇧R</kbd><span data-i18n="k2">Laatste gebied opnieuw</span></div>
+    <div class="key-row reveal" style="--r:2"><kbd style="--i:2">⌥⇧W</kbd><span data-i18n="k3">Venster vastleggen</span></div>
+    <div class="key-row reveal" style="--r:0"><kbd style="--i:3">⌥⇧3</kbd><span data-i18n="k4">Volledig scherm vastleggen</span></div>
+    <div class="key-row reveal" style="--r:1"><kbd style="--i:4">⌥⇧S</kbd><span data-i18n="k5">Scrollend vastleggen</span></div>
+    <div class="key-row reveal" style="--r:2"><kbd style="--i:5">⌥⇧D</kbd><span data-i18n="k6">Vastleggen met vertraging</span></div>
+    <div class="key-row reveal" style="--r:0"><kbd style="--i:6">⌥⇧V</kbd><span data-i18n="k7">Openen vanaf klembord</span></div>
+    <div class="key-row reveal" style="--r:1"><kbd style="--i:7">⌥⇧T</kbd><span data-i18n="k8">Tekst van scherm kopiëren</span></div>
+    <div class="key-row reveal" style="--r:2"><kbd style="--i:8">⌥⇧5</kbd><span data-i18n="k9">Scherm opnemen</span></div>
+  </div>
 </section>
 
 <section aria-labelledby="p-title">
-  <div class="privacy">
-    <div class="dot" aria-hidden="true"><span></span></div>
+  <div class="privacy reveal">
+    <div class="lock" aria-hidden="true"><span></span></div>
     <div>
+      <p class="kicker" style="color:#B3C0FF" data-i18n="p.kicker">Privacy</p>
       <h2 id="p-title" data-i18n="p.title">Je scherm blijft van jou</h2>
       <p data-i18n="p.text">ShotKit maakt geen netwerkverbindingen, heeft geen account en verzamelt geen gegevens. Screenshots blijven op je Mac tot je ze zelf deelt.</p>
-      <p style="margin-top:12px"><a href="privacy.html" style="color:#B3C0FF" data-i18n="p.link">Lees de privacyverklaring</a></p>
+      <p style="margin-top:12px"><a href="privacy.html" data-i18n="p.link">Lees de privacyverklaring</a></p>
     </div>
   </div>
+</section>
+
+<section class="final" aria-labelledby="cta-title">
+  <div class="icon reveal"><span class="orb"></span><span class="orb o2"></span><span class="orb o3"></span><img src="assets/icon-256.png" alt="" width="112" height="112"></div>
+  <h2 id="cta-title" class="reveal" data-i18n="cta.title">Klaar om vast te leggen?</h2>
+  <p class="reveal" data-i18n="cta.text">ShotKit komt naar de Mac App Store. Gratis, zonder account, en alles blijft op je Mac.</p>
+  <div class="cta reveal"><a class="btn btn-primary" href="#" aria-disabled="true" data-i18n="hero.cta">Binnenkort in de Mac App Store</a></div>
 </section>
 </main>
 <footer>

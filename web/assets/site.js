@@ -1,9 +1,39 @@
-// ShotKit website: Dutch/English switch and the current year in the footer.
+// ShotKit website: animations on scroll, Dutch/English switch, current year.
 (function () {
+  var d = document;
+  d.documentElement.classList.add("js");
+  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  // Border under the sticky header once the page scrolls
+  var top = d.querySelector(".top");
+  var onScroll = function () { if (top) top.classList.toggle("scrolled", window.scrollY > 8); };
+  window.addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
+
+  // Reveal blocks when they come into view
+  var els = d.querySelectorAll(".reveal");
+  if ("IntersectionObserver" in window && !reduce) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
+    }, { rootMargin: "0px 0px -8% 0px", threshold: 0.12 });
+    els.forEach(function (el) { io.observe(el); });
+  } else {
+    els.forEach(function (el) { el.classList.add("in"); });
+  }
+
   var en = {
     "nav.features": "Features", "nav.shortcuts": "Shortcuts", "nav.privacy": "Privacy", "nav.support": "Support",
     "hero.eyebrow": "Screenshot tool for macOS",
-    "hero.title": "Capture, mark up and share. In seconds.",
+    "hero.title1": "Capture, mark up and share.", "hero.title2": "In seconds.",
+    "chip.copied": "Text copied", "chip.rec": "Recording GIF", "toast": "Copied to clipboard",
+    "m1": "Bug reports", "m2": "Manuals", "m3": "Customer questions", "m4": "Presentations", "m5": "Tickets",
+    "m6": "Long chats", "m7": "Hiding passwords", "m8": "Step-by-step guides", "m9": "Design feedback", "m10": "Receipts and orders",
+    "s.kicker": "How it works", "s.title": "Three steps. Done.", "s.lead": "No windows to click through: ShotKit stays out of the way until you need it.",
+    "s1.t": "Press ⌥⇧4", "s1.d": "The screen freezes, so menus and tooltips stay put.",
+    "s2.t": "Pick an area", "s2.d": "Drag, or click a window. The magnifier helps with pixel-perfect edges.",
+    "s3.t": "Mark up and share", "s3.d": "Arrow, box, blur. Then copy, save or share in one click.",
+    "f.kicker": "Features", "k.kicker": "Keyboard", "p.kicker": "Privacy",
+    "cta.title": "Ready to capture?", "cta.text": "ShotKit is coming to the Mac App Store. Free, no account, everything stays on your Mac.",
     "hero.lead": "ShotKit lives in your menu bar. Pick an area, a window or the whole screen, draw arrows and boxes, blur what’s private and share it straight away.",
     "hero.cta": "Coming soon to the Mac App Store",
     "hero.more": "See what it can do",

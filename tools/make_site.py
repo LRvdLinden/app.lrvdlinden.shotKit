@@ -1,12 +1,4 @@
 """Builds the static website in web/ (Dutch markup, English via assets/site.js)."""
-ICON = {
- "area": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/><circle cx="12" cy="12" r="2" fill="currentColor"/></svg>',
- "scroll": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M12 8v8M9 13l3 3 3-3"/></svg>',
- "edit": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19L19 5M12 5h7v7"/></svg>',
- "text": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8V4h4M16 4h4v4M20 16v4h-4M8 20H4v-4M8 9h8M12 9v7"/></svg>',
- "pin": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4h6l-1 6 3 3H7l3-3-1-6zM12 13v7"/></svg>',
- "rec": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3" fill="currentColor"/></svg>',
-}
 
 def head(title, desc, path):
     url = "https://shotkit.lrvdlinden.app/" + path
@@ -30,8 +22,7 @@ def head(title, desc, path):
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-<div class="wrap">
-<header class="top">
+<header class="top"><div class="wrap top-in">
   <a class="brand" href="index.html"><img src="assets/icon-64.png" alt="" width="36" height="36">ShotKit</a>
   <nav class="nav" aria-label="Hoofdmenu">
     <a href="index.html#functies" data-i18n="nav.features">Functies</a>
@@ -40,7 +31,8 @@ def head(title, desc, path):
     <a href="support.html" data-i18n="nav.support">Support</a>
     <button class="lang" id="lang" type="button">English</button>
   </nav>
-</header>
+</div></header>
+<div class="wrap">
 '''
 
 FOOT = '''<footer>
@@ -66,88 +58,14 @@ FOOT = '''<footer>
 </html>
 '''
 
-def feature(icon, key, title, text):
-    return f'''    <article class="card">{ICON[icon]}<h3 data-i18n="{key}.t">{title}</h3><p data-i18n="{key}.d">{text}</p></article>\n'''
-
-keys = [("⌥⇧4","k1","Gebied vastleggen"),("⌥⇧R","k2","Laatste gebied opnieuw"),("⌥⇧W","k3","Venster vastleggen"),
-        ("⌥⇧3","k4","Volledig scherm vastleggen"),("⌥⇧S","k5","Scrollend vastleggen"),("⌥⇧D","k6","Vastleggen met vertraging"),
-        ("⌥⇧V","k7","Openen vanaf klembord"),("⌥⇧T","k8","Tekst van scherm kopiëren"),("⌥⇧5","k9","Scherm opnemen")]
-
-index = head("ShotKit – screenshots maken, markeren en delen op je Mac",
-             "ShotKit is een snelle screenshot-app voor de Mac: gebied, venster of scherm vastleggen, tekenen, vervagen, tekst kopiëren, vastpinnen en opnemen als video of GIF.", "")
-index += '''<main>
-<section class="hero" aria-labelledby="hero-title">
-  <div class="hero-text">
-    <p class="eyebrow" data-i18n="hero.eyebrow">Screenshot-app voor macOS</p>
-    <h1 id="hero-title" data-i18n="hero.title">Vastleggen, markeren en delen. In seconden.</h1>
-    <p class="lead" data-i18n="hero.lead">ShotKit woont in je menubalk. Kies een gebied, een venster of het hele scherm, teken pijlen en kaders, vervaag wat privé is en deel het meteen.</p>
-    <div class="cta">
-      <a class="btn btn-primary" href="#functies" aria-disabled="true" data-i18n="hero.cta">Binnenkort in de Mac App Store</a>
-      <a class="btn btn-ghost" href="#functies" data-i18n="hero.more">Bekijk wat het kan</a>
-    </div>
-    <p class="note" data-i18n="hero.note">Gratis · macOS 14 Sonoma of nieuwer · Geen account, geen tracking</p>
-  </div>
-  <div class="mock" role="img" aria-label="Voorbeeld van de ShotKit-editor met een pijl, een kader, genummerde stappen en een vervaagd stuk">
-    <div class="mock-bar"><span style="background:#FF5F57"></span><span style="background:#FEBC2E"></span><span style="background:#28C840"></span><span class="t">ShotKit — 2026-12-07 16.24.05</span></div>
-    <div class="mock-tools"><i>Selecteer</i><i>Rechthoek</i><i>Ellips</i><i class="on">Pijl</i><i>Tekst</i><i>Markeer</i><i>Vervaag</i><i>Teller</i><i>Bijsnijden</i></div>
-    <div class="mock-canvas">
-      <div class="shot">
-        <div class="nav-strip"></div>
-        <div class="l" style="top:24%;width:40%;height:6%;background:#C9CEDB"></div>
-        <div class="l" style="top:36%;width:48%"></div>
-        <div class="l" style="top:44%;width:42%"></div>
-        <div class="l" style="top:52%;width:30%"></div>
-        <div class="btn-fake"></div>
-        <div class="blur"></div>
-        <div class="box"></div>
-        <span class="count" style="left:2%;top:54%">1</span>
-        <span class="count" style="right:4%;top:20%">2</span>
-        <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><g fill="none" stroke="#FF7A2F" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"><path d="M95 95 L8 12"/><path d="M8 40 L8 12 L34 12"/></g></svg>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="functies" aria-labelledby="f-title">
-  <h2 id="f-title" data-i18n="f.title">Alles voor een duidelijke screenshot</h2>
-  <p class="section-lead" data-i18n="f.lead">Geïnspireerd door de vertrouwde werkwijze van Greenshot, opnieuw gebouwd voor de Mac.</p>
-  <div class="grid">
-'''
-index += feature("area","f1","Gebied, venster of volledig scherm","Het scherm bevriest terwijl je kiest, met een vergrootglas voor pixelprecieze randen.")
-index += feature("scroll","f2","Scrollend vastleggen","Lange webpagina’s en chats in één afbeelding: scroll gewoon en ShotKit plakt het aan elkaar.")
-index += feature("edit","f3","Editor met alle tools","Pijlen, rechthoeken, ellipsen, tekst, genummerde stappen, markeerstift, vervagen en bijsnijden.")
-index += feature("text","f4","Tekst van het scherm kopiëren","Kies een gebied en de tekst staat op je klembord. Herkenning gebeurt op je Mac.")
-index += feature("pin","f5","Vastpinnen op het scherm","Laat een screenshot boven andere vensters zweven als naslag tijdens je werk.")
-index += feature("rec","f6","Video of GIF opnemen","Neem een deel van het scherm op als MP4, of als GIF voor chats en tickets.")
-index += '''  </div>
-</section>
-
-<section id="sneltoetsen" aria-labelledby="k-title">
-  <h2 id="k-title" data-i18n="k.title">Sneltoetsen die overal werken</h2>
-  <p class="section-lead" data-i18n="k.lead">Elke sneltoets is ⌥⇧ plus één toets, dus je hoeft nooit naar de menubalk.</p>
-  <div class="keys-box"><table class="keys"><tbody>
-'''
-for k, key, label in keys:
-    index += f'    <tr><td><kbd>{k}</kbd></td><td data-i18n="{key}">{label}</td></tr>\n'
-index += '''  </tbody></table></div>
-</section>
-
-<section aria-labelledby="p-title">
-  <div class="privacy">
-    <div class="dot" aria-hidden="true"><span></span></div>
-    <div>
-      <h2 id="p-title" data-i18n="p.title">Je scherm blijft van jou</h2>
-      <p data-i18n="p.text">ShotKit maakt geen netwerkverbindingen, heeft geen account en verzamelt geen gegevens. Screenshots blijven op je Mac tot je ze zelf deelt.</p>
-      <p style="margin-top:12px"><a href="privacy.html" style="color:#B3C0FF" data-i18n="p.link">Lees de privacyverklaring</a></p>
-    </div>
-  </div>
-</section>
-</main>
-''' + FOOT
+import sys, os
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from site_index import build_index
+index = build_index(head, FOOT)
 
 privacy = head("Privacyverklaring – ShotKit", "Wat ShotKit met je gegevens doet: niets verlaat je Mac.", "privacy.html")
 privacy += '''<main class="page">
-  <h1 data-i18n="priv.title">Privacyverklaring</h1>
+  <h1 class="rise" data-i18n="priv.title">Privacyverklaring</h1>
   <p class="note" data-i18n="priv.updated">Laatst bijgewerkt: 7 december 2026</p>
   <p data-i18n="priv.p1">ShotKit is een screenshot-app voor macOS van LRvdLinden. Deze verklaring legt uit wat er met je gegevens gebeurt. Kort gezegd: niets verlaat je Mac.</p>
   <h2 data-i18n="priv.h1">Wat ShotKit verzamelt</h2>
@@ -172,11 +90,11 @@ faq = [("q1","a1","ShotKit zegt dat het geen toestemming heeft om het scherm op 
        ("q5","a5","Hoe kopieer ik tekst uit een afbeelding?","Druk op ⌥⇧T en kies de tekst, of klik in de editor op ‘Tekst kopiëren’. De tekst staat dan op je klembord.")]
 support = head("Support – ShotKit", "Antwoorden op veelgestelde vragen over ShotKit voor de Mac.", "support.html")
 support += '''<main class="page">
-  <h1 data-i18n="sup.title">Support</h1>
+  <h1 class="rise" data-i18n="sup.title">Support</h1>
   <p class="lead" data-i18n="sup.lead">Antwoorden op veelgestelde vragen over ShotKit.</p>
 '''
 for q, a, qt, at in faq:
-    support += f'  <details><summary data-i18n="{q}">{qt}</summary><p data-i18n="{a}">{at}</p></details>\n'
+    support += f'  <details class="reveal"><summary data-i18n="{q}">{qt}</summary><p data-i18n="{a}">{at}</p></details>\n'
 support += '''  <h2 data-i18n="sup.contact.h">Contact</h2>
   <p><span data-i18n="sup.contact.p">Staat je antwoord er niet bij? Neem contact op met de ontwikkelaar via</span> <a href="https://lrvdlinden.app">lrvdlinden.app</a>.</p>
 </main>
